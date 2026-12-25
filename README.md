@@ -179,3 +179,14 @@ Code0 was used as an AI development assistant during the development and review 
 ---
 
 Developed as a MERN stack placement tracking project.
+
+## Application Screenshots
+
+### Dashboard
+![CareerTrack Dashboard](screenshots/dashboard.png)
+
+### Add Application
+![Add Application Form](screenshots/add-application.png)
+
+### Search and Filter
+![Search and Filter Applications](screenshots/search-filter.png)
