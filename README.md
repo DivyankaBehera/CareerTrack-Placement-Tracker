@@ -190,3 +190,41 @@ Developed as a MERN stack placement tracking project.
 
 ### Search and Filter
 ![Search and Filter Applications](screenshots/search-filter.png)
+
+## Code0 Development Evidence
+
+The following screenshots document my actual Code0-assisted development activities. Code0 was used to analyze and review the existing implementation. I independently reviewed the suggestions and verified the project functionality.
+
+### Activity 1: Project Architecture Analysis
+
+Code0 analyzed the project structure and explained the communication between React, Express and MongoDB.
+
+![Architecture Analysis 1](screenshots/code0-activity-1-arch1.png)
+
+![Architecture Analysis 2](screenshots/code0-activity1-arch2.png)
+
+![Architecture Analysis 3](screenshots/code0-activity1-arch3.png)
+
+![Architecture Analysis 4](screenshots/code0-activity1-arch4.png)
+
+![Architecture Analysis 5](screenshots/code0-activity1-arch5.png)
+
+### Activity 2: Backend API Code Review
+
+Code0 reviewed the backend implementation, including MongoDB connectivity, CRUD operations, validation and error handling.
+
+![Backend Review 1](screenshots/code0-activity2-backend1.png)
+
+![Backend Review 2](screenshots/code0-activity2-backend2.png)
+
+![Backend Review 3](screenshots/code0-activity2-backend3.png)
+
+### Activity 3: React Frontend Code Review
+
+Code0 reviewed React state management, API integration, forms, search, filtering and error handling.
+
+![Frontend Review 1](screenshots/code0-activity3-frontend1.png)
+
+![Frontend Review 2](screenshots/code0-activity3-frontend2.png)
+
+![Frontend Review 3](screenshots/code0-activity3-frontend3.png)
